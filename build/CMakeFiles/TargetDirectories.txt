@@ -1,0 +1,3 @@
+/Users/panteleevkirill/Documents/Set5_A3/build/CMakeFiles/hll_lab.dir
+/Users/panteleevkirill/Documents/Set5_A3/build/CMakeFiles/edit_cache.dir
+/Users/panteleevkirill/Documents/Set5_A3/build/CMakeFiles/rebuild_cache.dir
